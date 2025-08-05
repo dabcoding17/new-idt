@@ -1,0 +1,159 @@
+:root {
+  --primary: #1e3a8a;
+  --secondary: #60a5fa;
+  --bg: #f0f8ff;
+  --card: #ffffff;
+  --text: #222;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(to right, #f0f8ff, #60a5fa);
+  color: var(--text);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem;
+}
+
+header {
+  background-color: var(--primary);
+  width: 100%;
+  padding: 1rem 2rem;
+  color: white;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+h1 {
+  margin-bottom: 1rem;
+}
+
+.container {
+  max-width: 800px;
+  width: 100%;
+  background-color: var(--card);
+  border-radius: 1rem;
+  padding: 2rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+  text-align: center;
+}
+
+.form label,
+.form input,
+.form select {
+  display: block;
+  width: 100%;
+  margin: 0.5rem 0;
+}
+
+input,
+select {
+  padding: 0.6rem;
+  border-radius: 0.5rem;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+button {
+  background: var(--primary);
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  border-radius: 0.5rem;
+  margin-top: 1rem;
+  cursor: pointer;
+}
+
+button:hover {
+  background: var(--secondary);
+}
+
+.results {
+  margin-top: 2rem;
+  padding: 1rem;
+  background: #e1f5fe;
+  border-radius: 0.5rem;
+  font-size: 1.1rem;
+}
+
+table {
+  width: 100%;
+  margin-top: 2rem;
+  border-collapse: collapse;
+  background: #ffffff;
+}
+
+th,
+td {
+  padding: 10px;
+  text-align: left;
+  border: 1px solid #ddd;
+}
+
+th {
+  background-color: #60a5fa;
+  color: white;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.description h3 {
+  color: var(--primary);
+  margin-top: 20px;
+}
+
+.description ul {
+  list-style-type: square;
+  margin-left: 20px;
+}
+
+.description p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+footer {
+  background-color: var(--primary);
+  color: white;
+  padding: 1rem;
+  text-align: center;
+  margin-top: 40px;
+  width: 100%;
+}
+.form input[type="email"],
+.form input[type="password"] {
+  padding: 0.6rem;
+  width: 100%;
+  margin-bottom: 1rem;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 0.5rem;
+}
+
+.form p {
+  font-size: 0.9rem;
+}
+
+.form a {
+  color: var(--primary);
+  text-decoration: underline;
+}
